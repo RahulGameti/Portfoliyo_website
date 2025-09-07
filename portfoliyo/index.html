@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rahul Gameti | Data Analyst Portfolio</title>
+
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #111;
+      color: #eee;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #000;
+      color: #ffa500;
+      padding: 20px 40px;
+      box-shadow: 0 4px 10px rgba(255, 165, 0, 0.3);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    .header-image {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #ffa500;
+      object-fit: cover;
+    }
+
+    nav {
+      text-align: center;
+      padding: 15px;
+      background-color: #222;
+    }
+
+    nav a {
+      color: #ffa500;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #ffa500;
+      border-bottom: 2px solid #ffa500;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    .profile-image {
+      display: block;
+      margin: 0 auto 20px;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #ffa500;
+      object-fit: cover;
+    }
+
+    .projects,
+    .skills,
+    .certs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #222;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px rgba(255, 165, 0, 0.2);
+      flex: 1 1 280px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 20px rgba(255, 165, 0, 0.4);
+    }
+
+    footer {
+      background-color: #000;
+      color: #ffa500;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+    }
+
+    a.button {
+      background-color: #ffa500;
+      color: #000;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 8px;
+      display: inline-block;
+      margin-top: 15px;
+      transition: background-color 0.3s;
+    }
+
+    a.button:hover {
+      background-color: #ffb84d;
+    }
+
+    a {
+      color: #ffa500;
+    }
+
+    a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header with Name Left & Photo Right -->
+  <header>
+    <h1>Rahul Gameti</h1>
+    <img src="profile.jpg" alt="Rahul Gameti" class="header-image" />
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <p>Hello! I'm Rahul Gameti, a highly motivated professional currently working as a Customer Support Executive at Tech Mahindra. I am transitioning into the field of data analytics, passionate about turning raw data into actionable insights. I enjoy solving problems, visualizing data, and helping teams make data-driven decisions.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>SQL</h3>
+        <p>Data querying, joins, subqueries, aggregations</p>
+      </div>
+      <div class="card">
+        <h3>Excel</h3>
+        <p>Pivot tables, charts, dashboards, data cleaning</p>
+      </div>
+      <div class="card">
+        <h3>Power BI</h3>
+        <p>Interactive dashboards, DAX, data modeling</p>
+      </div>
+      <div class="card">
+        <h3>Tableau</h3>
+        <p>Data visualization, storytelling with dashboards</p>
+      </div>
+      <div class="card">
+        <h3>Python</h3>
+        <p>Pandas, Matplotlib, data wrangling and analysis</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Customer Churn Analysis</h3>
+        <p>Used Python and Pandas to identify churn factors from telecom dataset. Achieved 85% accuracy using logistic regression.</p>
+        <a class="button" href="https://github.com/yourusername/project1" target="_blank">View on GitHub</a>
+      </div>
+      <div class="card">
+        <h3>Sales Dashboard (Power BI)</h3>
+        <p>Created an interactive dashboard to analyze revenue, regions, and sales trends. Used slicers and DAX measures.</p>
+        <a class="button" href="https://app.powerbi.com/groups/me" target="_blank">View Dashboard</a>
+      </div>
+      <div class="card">
+        <h3>E-commerce SQL Analysis</h3>
+        <p>Analyzed customer orders using SQL. Focused on product performance and seasonal trends.</p>
+        <a class="button" href="https://github.com/yourusername/project2" target="_blank">View on GitHub</a>
+      </div>
+      <div class="card">
+        <h3>Ticket Resolution Dashboard (Excel)</h3>
+        <p>Built a dashboard to track average resolution time, agent performance, and SLA compliance using pivot charts.</p>
+        <a class="button" href="https://github.com/yourusername/project3" target="_blank">View File</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certs">
+      <div class="card">
+        <h3>Google Data Analytics Certificate</h3>
+        <p>Coursera – Completed in 2025</p>
+      </div>
+      <div class="card">
+        <h3>SQL for Data Science</h3>
+        <p>Udemy – Completed in 2025</p>
+      </div>
+      <div class="card">
+        <h3>Power BI Fundamentals</h3>
+        <p>LinkedIn Learning – Completed in 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:rahulgameti05@gmail.com">rahulgameti05@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/RahulGameti" target="_blank">github.com/RahulGameti</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/rahul-gameti-600a031b0/" target="_blank">linkedin.com/in/rahul-gameti-600a031b0</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rahul Gameti | Data Analyst Portfolio</p>
+  </footer>
+
+</body>
+
+</html>
